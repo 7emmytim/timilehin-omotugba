@@ -73,6 +73,18 @@
             "Church",
             "Community"
         ],
-        "description": "A church website for finding worship centres, listening to sermons and reading devotionals."
+        "description": "A church website for edifying content and learning about God."
+    },
+    {
+        "name": "Personal Portfolio",
+        "company": "Timilehin Omotugba",
+        "image": "personal-portfolio",
+        "video": "personal-portfolio",
+        "url": "https://timilehinomotugba.com/",
+        "tags": [
+            "Portfolio",
+            "Personal"
+        ],
+        "description": "My personal portfolio, with selected projects, experience and a code view of the site."
     }
 ]
