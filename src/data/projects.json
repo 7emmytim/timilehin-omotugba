@@ -62,5 +62,17 @@
             "NICRAT"
         ],
         "description": "A grant management platform. NICRAT, a national research institute, runs its funding calls on it."
+    },
+    {
+        "name": "The Edifying Assembly",
+        "company": "The Edifying Assembly",
+        "image": "the-edifying-assembly",
+        "video": "the-edifying-assembly",
+        "url": "https://theedifyingassembly.com/",
+        "tags": [
+            "Church",
+            "Community"
+        ],
+        "description": "A church website for finding worship centres, listening to sermons and reading devotionals."
     }
 ]
