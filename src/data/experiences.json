@@ -7,12 +7,19 @@
         "duration": "2025 - Present",
         "period": "2025 – now",
         "highlights": [
-            "Build and maintain client and internal products with React and TypeScript, including a Dutch retail webshop, a trading app, an AI course site and social media tools."
+            "Took over a Dutch retail client's webshop from another agency, moved its zip-file releases to CI/CD (Azure Pipelines, Docker, Helm, ArgoCD) and fixed cancelled payments that still created orders. Kept on after a 7-week trial.",
+            "Sole engineer on a trading app that turns a day trader's spreadsheet strategy into a risk-checked order ticket. Signed off two weeks after kickoff, with tests growing from 57 to 203.",
+            "Created and led an internal marketing platform that publishes to 6 social platforms, and cut a slow page from 4s to 0.46s.",
+            "Built the AI writing copilot, content calendar and billing flows for a LinkedIn content SaaS, and cut slow database queries from 282 to 1."
         ],
-        "summary": "I build client and internal products with React and TypeScript: a Dutch retail webshop, a trading app, an AI course site and social media tools.",
+        "summary": "I build client and internal products with React and TypeScript, including a Dutch retail webshop, a trading app, an AI course site and social media tools.",
         "skills": [
             "React",
-            "TypeScript"
+            "Next.js",
+            "TypeScript",
+            "Node.js",
+            "Supabase",
+            "Docker"
         ]
     },
     {
@@ -45,13 +52,15 @@
         "duration": "Mar 2025 - Sep 2025",
         "period": "2025",
         "highlights": [
-            "Built the frontend for SydFunds, a grant management platform that covers the grant lifecycle from application to closeout.",
-            "Built NICRAT's grants portal on SydFunds, including the application and review screens."
+            "Built the frontend for SydFunds, Sydani's grant management platform, in a team of four, and shipped it in seven weeks to NICRAT, a national cancer research institute.",
+            "Built a form builder and a workflow builder so staff can set up each grant's application form and stages without code, plus review, approval and Access Bank payment flows, and the sydfunds.com marketing site."
         ],
-        "summary": "Built SydFunds, a grant management platform, and NICRAT's grants portal on top of it, including the application and review screens.",
+        "summary": "I built the frontend for SydFunds, a grant management platform, and it went live for NICRAT, a national cancer research institute, seven weeks after I started.",
         "skills": [
             "Next.js",
-            "TypeScript"
+            "TypeScript",
+            "Mantine UI",
+            "TanStack Query"
         ]
     },
     {
@@ -63,14 +72,11 @@
         "period": "2022 - 2024",
         "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFzwYyUSOmaoA/company-logo_100_100/company-logo_100_100/0/1674620522771?e=1761782400&v=beta&t=dfFVHOwZL7Nnbo8c9uEnfdA5SMR1YvIG1n6-zNXhCTA",
         "highlights": [
-            "Sole frontend engineer on two versions of Helpa's user and admin platforms, a crowdfunding service for medical bills and social causes, working with a backend engineer, a product designer and management.",
-            "Built separate workflows for four kinds of users.",
-            "Built a page builder that lets NGOs set up their own page, theme and features.",
-            "Built a multi-currency donation flow with several payment gateways.",
-            "Built role-based sign-in with Next.js middleware, with activity tracking.",
-            "Improved SEO for better search visibility."
+            "Sole frontend engineer on Helpa, a crowdfunding platform for medical bills and social causes, building its first donor, fundraiser and admin apps from scratch in Next.js.",
+            "Took donations through Paystack, Flutterwave, Squad and Stripe, and added a blog, an affiliate programme, recurring NGO donations and an AI story writer.",
+            "Rebuilt the user app and admin dashboard in TypeScript as v2, including websites NGOs can set up for themselves, and took both live."
         ],
-        "summary": "As the sole frontend engineer, I built two versions of Helpa's user and admin platforms, including donations in several currencies.",
+        "summary": "As the sole frontend engineer, I built the first version of Helpa's donor, fundraiser and admin apps, then rebuilt them in TypeScript as v2, which runs on helpa.me today.",
         "skills": [
             "Next.js",
             "Mantine UI",

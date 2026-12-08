@@ -1,7 +1,7 @@
 {
     "name": "Timilehin Omotugba",
     "title": "Senior React Engineer",
-    "summary": "Senior React engineer with {years} years of experience building web apps with Next.js and TypeScript, from a commodities trading platform to fundraising and grant management products. I care about fast, accessible interfaces and code the next developer can pick up easily.",
+    "summary": "Senior React engineer with {years} years of experience building web apps with Next.js and TypeScript, from a commodities trading platform to fundraising, grant management and SaaS products. I also work on the backend (Node.js, Supabase, PostgreSQL) and CI/CD, and I build with Claude Code and Codex, reviewing every line before it ships.",
     "contact": [
         {
             "label": "omotugbatimilehin7@gmail.com",
@@ -27,19 +27,23 @@
     "skills": [
         {
             "group": "Languages",
-            "items": ["TypeScript", "JavaScript", "HTML", "CSS"]
+            "items": ["TypeScript", "JavaScript", "SQL", "HTML", "CSS"]
         },
         {
             "group": "Frameworks",
             "items": ["React", "Next.js", "Tailwind CSS", "Mantine UI", "Redux", "TanStack Query"]
         },
         {
+            "group": "Backend and data",
+            "items": ["Node.js", "Supabase", "PostgreSQL"]
+        },
+        {
             "group": "Tools",
-            "items": ["Vitest", "Git", "GitHub", "Bitbucket", "Vite", "ESLint", "Figma", "Jira"]
+            "items": ["Vitest", "Playwright", "Docker", "GitHub Actions", "Git", "Vite", "Figma", "Jira"]
         },
         {
             "group": "Practices",
-            "items": ["accessibility", "performance", "SEO", "authentication (NextAuth.js)", "API integration"]
+            "items": ["CI/CD", "accessibility", "performance", "SEO", "authentication", "AI-assisted development"]
         }
     ],
     "education": [
