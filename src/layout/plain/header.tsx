@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNav } from "@/context";
 import { ResumeButton } from "./resume-dialog";
-import { WRAP } from "./shared";
+import { SideRails, WRAP } from "./shared";
 
 export function Header() {
   const { items, active, goTo } = useNav();
@@ -23,6 +23,7 @@ export function Header() {
         scrolled ? "border-rule" : "border-transparent"
       }`}
     >
+      <SideRails />
       <div
         className={`${WRAP} flex h-[68px] items-center gap-3 min-[860px]:h-[76px] min-[860px]:gap-8`}
       >

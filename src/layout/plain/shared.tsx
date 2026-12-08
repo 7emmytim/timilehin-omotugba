@@ -3,6 +3,16 @@ import type { ReactNode } from "react";
 /** The page column every plain section sits in. */
 export const WRAP = "mx-auto w-full max-w-[1180px] px-[clamp(20px,4vw,48px)]";
 
+/** The 1084px desktop content column has 24px of space before each rail. */
+export function SideRails() {
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-y-0 left-1/2 z-20 hidden w-[1132px] -translate-x-1/2 border-x border-rule min-[1280px]:block"
+    />
+  );
+}
+
 /** Small green label above a section heading, then the heading itself. */
 export function SectionTitle({
   kicker,
