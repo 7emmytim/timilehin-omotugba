@@ -17,24 +17,23 @@
     },
     {
         "company": "AFEX",
-        "title": "Senior Frontend Developer",
+        "title": "Frontend Developer",
         "type": "Full-time",
         "location": "Hybrid",
-        "duration": "Jan 2021",
-        "period": "2021",
+        "duration": "Jan 2021 - Jul 2023",
+        "period": "2021 - 2023",
         "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGUXraIhl0u8w/company-logo_100_100/company-logo_100_100/0/1630644778319/afex_commodities_exchange_logo?e=1761782400&v=beta&t=1wjrZWIqYHNZTCs8LidvduOyfTXZDsdZboo4sBrciYM",
         "highlights": [
-            "Built and maintained responsive, secure components for Africa Exchange, AFEX's commodities trading platform, from Figma designs and backend APIs.",
-            "Built the public website and internal admin dashboard for Cudie, AFEX's payments app.",
-            "Worked in Agile sprints with other frontend developers, designers, product managers and backend engineers.",
-            "Led performance work and refactored legacy components as business needs changed.",
-            "Applied security practices against common web vulnerabilities."
+            "Joined as an intern in 2021 and became a Frontend Developer in 2022.",
+            "Wrote most of the frontend for ComX, AFEX's commodities trading web app, in React, including live prices and the order book over websockets, spot and OTC trading, loans and multi-currency.",
+            "Started the ComX admin app and AFEX's payment portal, setting the portal's architecture in Next.js and TypeScript."
         ],
-        "summary": "As part of AFEX's frontend team, I built screens for the Africa Exchange trading platform, plus Cudie's website and internal admin dashboard, and kept them fast and secure.",
+        "summary": "I joined AFEX as an intern in 2021 and wrote most of the frontend for ComX, its commodities trading web app, plus its admin app and payment portal.",
         "skills": [
             "Next.js",
+            "React",
             "TypeScript",
-            "Bitbucket",
+            "Mantine UI",
             "Vitest"
         ]
     },

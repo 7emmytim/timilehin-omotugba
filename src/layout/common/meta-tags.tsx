@@ -123,11 +123,6 @@ export function MetaTags() {
               "https://www.linkedin.com/in/timilehin-omotugba",
               "https://x.com/7emmytim",
             ],
-            // worksFor: {
-            //   "@type": "Organization",
-            //   name: "AFEX",
-            //   url: "https://company-website.com",
-            // },
           }),
         }}
       />
