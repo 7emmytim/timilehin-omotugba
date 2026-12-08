@@ -28,7 +28,7 @@ export function Hero() {
               aria-hidden="true"
               className="block h-[7px] w-[7px] rounded-full bg-leaf shadow-[0_0_0_4px_rgba(42,110,76,0.15)]"
             />
-            Say hello
+            Open to work
           </a>
         </p>
 
