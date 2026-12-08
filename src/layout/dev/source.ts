@@ -28,7 +28,7 @@ export function buildSource(): SourceSection[] {
     [t.com("/**")],
     [
       t.com(
-        ` * Frontend Engineer (React, Next.js, TypeScript). ${yearsShipping()}+ years shipping production React.`,
+        ` * Senior React Engineer (Next.js, TypeScript). ${yearsShipping()}+ years shipping production React.`,
       ),
     ],
     [t.com(` * Currently at ${experiences[0].company}. Open to new work.`)],
@@ -43,7 +43,7 @@ export function buildSource(): SourceSection[] {
       t.p(" = {"),
     ],
     [t.p(`${INDENT}name: `), t.str("Timilehin Omotugba"), t.p(",")],
-    [t.p(`${INDENT}role: `), t.str("Frontend Engineer"), t.p(",")],
+    [t.p(`${INDENT}role: `), t.str("Senior React Engineer"), t.p(",")],
     [
       t.p(`${INDENT}location: `),
       t.str("Remote"),

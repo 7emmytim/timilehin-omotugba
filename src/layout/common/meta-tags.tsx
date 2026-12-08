@@ -2,15 +2,15 @@ import Head from "next/head";
 import { yearsInWords } from "@/lib";
 
 /**
- * The page says "Frontend Engineer" so it doesn't box the role in. The
+ * The page uses the ReactSquad title, "Senior React Engineer". The
  * search-facing text names the stack, so searches for React, Next.js or
  * TypeScript engineers can still find the page.
  */
-const TITLE = "Timilehin Omotugba | Frontend Engineer, React & TypeScript";
+const TITLE = "Timilehin Omotugba | Senior React Engineer, Next.js & TypeScript";
 const STACK = ["React", "Next.js", "TypeScript", "Tailwind CSS"];
 
 export function MetaTags() {
-  const shareDescription = `Frontend engineer in Abuja, Nigeria. ${yearsInWords({ capitalize: true })} years building websites and apps with React, Next.js and TypeScript for trading, healthcare and research teams. Turn on dev mode to read the site as source.`;
+  const shareDescription = `Senior React engineer in Abuja, Nigeria. ${yearsInWords({ capitalize: true })} years building websites and apps with React, Next.js and TypeScript for trading, healthcare and research teams. Turn on dev mode to read the site as source.`;
 
   return (
     <Head>
@@ -25,12 +25,12 @@ export function MetaTags() {
       <meta name="title" content={TITLE} />
       <meta
         name="description"
-        content={`Frontend engineer in Abuja, Nigeria, building with React, Next.js and TypeScript. ${yearsInWords({ capitalize: true })} years shipping production apps for trading, healthcare and research teams.`}
+        content={`Senior React engineer in Abuja, Nigeria, building with Next.js and TypeScript. ${yearsInWords({ capitalize: true })} years shipping production apps for trading, healthcare and research teams.`}
       />
       {/* The spellings people actually type, not just the official names. */}
       <meta
         name="keywords"
-        content="Timilehin Omotugba, Frontend Engineer, React Engineer, React Developer, ReactJS, Next.js Developer, NextJS, TypeScript Developer, React, Next.js, TypeScript, Tailwind CSS, SaaS, Frontend Developer, Software Engineer, Abuja, Nigeria, Portfolio"
+        content="Timilehin Omotugba, Senior React Engineer, Senior React Developer, Frontend Engineer, React Engineer, React Developer, ReactJS, Next.js Developer, NextJS, TypeScript Developer, React, Next.js, TypeScript, Tailwind CSS, SaaS, Frontend Developer, Software Engineer, Abuja, Nigeria, Portfolio"
       />
       <meta name="author" content="Timilehin Omotugba" />
       <meta name="robots" content="index, follow" />
@@ -55,7 +55,7 @@ export function MetaTags() {
       <meta property="og:image:height" content="630" />
       <meta
         property="og:image:alt"
-        content="Timilehin Omotugba, Frontend Engineer"
+        content="Timilehin Omotugba, Senior React Engineer"
       />
 
       {/* Twitter */}
@@ -109,7 +109,7 @@ export function MetaTags() {
             name: "Timilehin Omotugba",
             url: "https://timilehinomotugba.com",
             image: "https://timilehinomotugba.com/avatar.png",
-            jobTitle: "Frontend Engineer",
+            jobTitle: "Senior React Engineer",
             knowsAbout: STACK,
             address: {
               "@type": "PostalAddress",
@@ -117,7 +117,7 @@ export function MetaTags() {
               addressCountry: "NG",
             },
             description:
-              "Frontend engineer building clean, responsive, performant web applications with React, Next.js and TypeScript.",
+              "Senior React engineer building clean, responsive, performant web applications with React, Next.js and TypeScript.",
             sameAs: [
               "https://github.com/7emmytim",
               "https://www.linkedin.com/in/timilehin-omotugba",
