@@ -1,7 +1,7 @@
 [
     {
         "name": "Bad Decisions",
-        "company": "Bad Decisions",
+        "company": "ReactSquad",
         "image": "baddecisions",
         "video": "baddecisions",
         "url": "https://ai.baddecisions.studio/",
@@ -9,7 +9,7 @@
             "Education",
             "AI"
         ],
-        "description": "The site for an AI training program, built for people at any level."
+        "description": "The site for an AI training program for people at any level, which I built as an engineer at ReactSquad."
     },
     {
         "name": "Africa Exchange",
