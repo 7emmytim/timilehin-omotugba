@@ -13,7 +13,12 @@ import { Work } from "./work";
  */
 export function PlainPage() {
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-paper text-ink">
+    <div className="relative flex min-h-[100dvh] flex-col bg-paper text-ink">
+      {/* The desktop content is 1084px wide. Leave 24px before each rail. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 left-1/2 z-20 hidden w-[1132px] -translate-x-1/2 border-x border-rule min-[1280px]:block"
+      />
       <Header />
       {/* Fixed to the corner, but early in the DOM so keyboard users reach it
           right after the header. */}
