@@ -5,6 +5,7 @@ import { Facts } from "./facts";
 import { Footer } from "./footer";
 import { Header } from "./header";
 import { Hero } from "./hero";
+import { Playground } from "./playground";
 import { SideRails } from "./shared";
 import { Work } from "./work";
 
@@ -25,6 +26,7 @@ export function PlainPage() {
         <Facts />
         <Work />
         <Experience />
+        <Playground />
         <Contact />
       </main>
       <Footer />

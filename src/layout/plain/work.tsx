@@ -246,7 +246,7 @@ function ProjectRow({ project, index }: { project: Project; index: number }) {
   const { name, tags, description } = project;
 
   return (
-    <li className="grid gap-[18px] border-t border-rule py-7 min-[860px]:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] min-[860px]:items-center min-[860px]:gap-[clamp(28px,5vw,64px)] min-[860px]:py-[clamp(28px,4vw,44px)]">
+    <li id={`project-${project.image}`} className="grid gap-[18px] border-t border-rule py-7 min-[860px]:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] min-[860px]:items-center min-[860px]:gap-[clamp(28px,5vw,64px)] min-[860px]:py-[clamp(28px,4vw,44px)]">
       <Shot project={project} size="row" flip={index % 2 === 1} />
 
       <div>
@@ -279,7 +279,7 @@ function ProjectCard({ project }: { project: Project }) {
   const { name, tags, description } = project;
 
   return (
-    <li className="flex flex-col">
+    <li id={`project-${project.image}`} className="flex flex-col">
       <Shot project={project} size="card" />
       <h4 className="m-0 mt-4 text-xl font-semibold tracking-[-0.02em] text-ink">
         {name}
