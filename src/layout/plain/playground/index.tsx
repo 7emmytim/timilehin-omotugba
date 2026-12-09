@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Accent, SectionTitle, WRAP } from "../shared";
 import {
   designQuestions, flagQuestion, localFlags, projectQuestion, projectQuestions,
-  shuffle, starterCountries, starterFlags, type Country, type Question,
+  shuffle, starterCountries, type Country, type Question,
 } from "./questions";
 
 const games = [
@@ -13,12 +13,6 @@ const games = [
 ] as const;
 
 type Game = (typeof games)[number]["id"];
-
-const initialRounds: Record<Game, Question[]> = {
-  flags: starterFlags,
-  projects: [projectQuestion(projectQuestions[1], false)],
-  design: designQuestions.slice(0, 3),
-};
 
 const actionClass = "inline-flex min-h-11 items-center rounded-full bg-leaf px-4 py-2 text-sm font-semibold text-white hover:bg-leaf/90 disabled:opacity-70";
 
@@ -50,7 +44,7 @@ function FlagArt({ country, onLoad, onError }: { country: Country; onLoad: () =>
   );
 }
 
-function nextQuestions(pool: Question[], seen: Set<string>, count: number) {
+function nextQuestions<T extends { id: string }>(pool: T[], seen: Set<string>, count: number) {
   const fresh = shuffle(pool.filter(({ id }) => !seen.has(id)));
   if (fresh.length >= count) return fresh.slice(0, count);
 
@@ -59,14 +53,14 @@ function nextQuestions(pool: Question[], seen: Set<string>, count: number) {
   return [...fresh, ...shuffle(pool.filter(({ id }) => !selected.has(id)))].slice(0, count);
 }
 
-function Quiz({ game }: { game: Game }) {
-  const [round, setRound] = useState(initialRounds[game]);
+function Quiz({ game, active }: { game: Game; active: boolean }) {
+  const [round, setRound] = useState<Question[]>([]);
   const [position, setPosition] = useState(0);
   const [selected, setSelected] = useState<string>();
   const [score, setScore] = useState(0);
   const [loading, setLoading] = useState(false);
   const [loadedFlag, setLoadedFlag] = useState<string>();
-  const seen = useRef(new Set(initialRounds[game].map(({ id }) => id)));
+  const seen = useRef(new Set<string>());
   const cachedCountries = useRef<Country[]>(null);
   const flagsUnavailable = useRef(false);
   const busy = useRef(false);
@@ -77,11 +71,11 @@ function Quiz({ game }: { game: Game }) {
   const gameLabel = games.find(({ id }) => id === game)?.label;
   const visual = game !== "design";
 
-  function focusHeading() {
+  const focusHeading = useCallback(() => {
     requestAnimationFrame(() => {
       if (!heading.current?.closest("[hidden]")) heading.current?.focus();
     });
-  }
+  }, []);
 
   function choose(answer: string) {
     if (answered || waitingForFlag) return;
@@ -89,7 +83,7 @@ function Quiz({ game }: { game: Game }) {
     if (answer === question.answer) setScore(score + 1);
   }
 
-  async function replay() {
+  const startRound = useCallback(async (moveFocus: boolean) => {
     if (busy.current) return;
     busy.current = true;
     try {
@@ -109,32 +103,37 @@ function Quiz({ game }: { game: Game }) {
           ...starterCountries,
         ].map((country) => [country.code, country])).values()];
         const ambiguous = [["id", "mc"], ["td", "ro"], ["au", "hm"], ["no", "sj"], ["fi", "ax"]];
-        const pool = countries.map((country) => {
+        const pool = countries.map((country) => ({ id: country.code, country }));
+        questions = nextQuestions(pool, seen.current, 5).map(({ country }) => {
           const excluded = ambiguous.find((group) => group.includes(country.code)) ?? [country.code];
           const choices = shuffle(countries.filter(({ code, name }) =>
             !excluded.includes(code) && name !== country.name,
           )).slice(0, 3);
           return flagQuestion(country, shuffle([country, ...choices]));
         });
-        questions = nextQuestions(pool, seen.current, 5);
       } else if (game === "design") {
         questions = nextQuestions(designQuestions, seen.current, 3)
           .map((item) => ({ ...item, options: shuffle(item.options) }));
       } else {
         questions = nextQuestions(projectQuestions, seen.current, 1)
-          .map((item) => projectQuestion(item, true));
+          .map((item) => projectQuestion(item));
       }
       questions.forEach(({ id }) => seen.current.add(id));
       setRound(questions);
       setPosition(0);
       setSelected(undefined);
       setScore(0);
-      focusHeading();
+      setLoadedFlag(undefined);
+      if (moveFocus) focusHeading();
     } finally {
       busy.current = false;
       setLoading(false);
     }
-  }
+  }, [game, focusHeading]);
+
+  useEffect(() => {
+    if (active && round.length === 0) void startRound(false);
+  }, [active, round.length, startRound]);
 
   function replaceUnavailableFlag() {
     flagsUnavailable.current = true;
@@ -150,6 +149,14 @@ function Quiz({ game }: { game: Game }) {
     setRound((current) => current.map((item, index) =>
       index === position && item.id === question.id ? replacement : item,
     ));
+  }
+
+  if (!round.length) {
+    return (
+      <div className="grid min-h-52 place-items-center rounded-2xl border border-rule bg-paper-raised p-4">
+        <p role="status" className="text-ink-60">{game === "flags" ? "Loading flags…" : "Setting up your round…"}</p>
+      </div>
+    );
   }
 
   return (
@@ -220,7 +227,7 @@ function Quiz({ game }: { game: Game }) {
               className={actionClass}
               disabled={loading}
               onClick={() => {
-                if (!question || game === "projects") void replay();
+                if (!question || game === "projects") void startRound(true);
                 else {
                   setPosition(position + 1);
                   setSelected(undefined);
@@ -282,7 +289,7 @@ export function Playground() {
         </div>
         {games.map(({ id }) => (
           <div key={id} role="tabpanel" id={`playground-game-${id}`} aria-labelledby={`playground-tab-${id}`} hidden={active !== id}>
-            <Quiz game={id} />
+            <Quiz game={id} active={active === id} />
           </div>
         ))}
       </div>

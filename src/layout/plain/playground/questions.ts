@@ -55,13 +55,6 @@ export function flagQuestion(country: Country, choices: Country[]): Question {
   };
 }
 
-export const starterFlags = starterCountries.slice(0, 5).map((country, index) => {
-  const choices = [country, ...starterCountries.slice(index + 1, index + 4)];
-  // Keep the server and initial client render identical.
-  choices.push(...choices.splice(0, index % 4));
-  return flagQuestion(country, choices);
-});
-
 const projectQuestions: Question[] = projects.filter(({ description, name }) =>
   description && name !== "Personal Portfolio",
 ).map((project) => ({
@@ -74,10 +67,10 @@ const projectQuestions: Question[] = projects.filter(({ description, name }) =>
   project: { name: project.name, anchor: `#project-${project.image}` },
 }));
 
-export function projectQuestion(question: Question, random: boolean): Question {
+export function projectQuestion(question: Question): Question {
   const others = projectQuestions.filter(({ id }) => id !== question.id);
-  const choices = [question, ...(random ? shuffle(others) : others).slice(0, 3)];
-  return { ...question, options: (random ? shuffle(choices) : choices).map(({ answer }) => ({ label: answer })) };
+  const choices = [question, ...shuffle(others).slice(0, 3)];
+  return { ...question, options: shuffle(choices).map(({ answer }) => ({ label: answer })) };
 }
 
 export { projectQuestions };
