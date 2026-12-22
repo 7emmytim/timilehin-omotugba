@@ -31,7 +31,7 @@ export function buildSource(): SourceSection[] {
         ` * Senior React Engineer (Next.js, TypeScript). ${yearsShipping()}+ years shipping production React.`,
       ),
     ],
-    [t.com(` * Currently at ${experiences[0].company}. Open to new work.`)],
+    [t.com(" * Open to new work.")],
     [t.com(" */")],
     BLANK,
     [
