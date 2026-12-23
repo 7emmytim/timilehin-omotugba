@@ -150,9 +150,10 @@ export function Project() {
             {name}
           </h3>
           <p className="m-0 mt-2.5 max-w-[44ch] text-base leading-[1.6] text-ink-75">
-            Most of my work has been on company products, which their own teams
-            now run and keep changing. This is the one I manage day to day, so
-            what you see here is my work.
+            A church website for sermons, devotionals and finding a centre
+            nearby. I manage it day to day. Most of my other work is on company
+            products, some of them internal, so it&apos;s described under
+            Experience.
           </p>
           <div className="mt-[22px] flex flex-wrap gap-x-6 gap-y-3">
             <Link href={url} target="_blank" rel="noopener noreferrer" className={LINK}>
