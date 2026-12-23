@@ -69,7 +69,6 @@
         "location": "Remote",
         "duration": "Jan 2023 - Mar 2023",
         "period": "2023",
-        "resume": false,
         "highlights": [
             "Took over a tech talent platform's Next.js marketing site and got it to production in under four weeks, with content managed in a Strapi CMS through GraphQL.",
             "Built the talents page, the new homepage, hire and newsletter forms with email validation, and a blog with per-post SEO tags, from Figma designs."
