@@ -46,6 +46,20 @@
             "items": ["CI/CD", "accessibility", "performance", "SEO", "authentication", "AI-assisted development"]
         }
     ],
+    "experience": [
+        {
+            "company": "AFEX",
+            "title": "Frontend Developer",
+            "type": "Full-time",
+            "location": "Hybrid",
+            "duration": "Jan 2021 - Jul 2023",
+            "highlights": [
+                "Joined as an intern in 2021 and became a Frontend Developer in 2022.",
+                "Worked with other engineers on a commodities trading web app in React, including the live order book, spot and OTC trading, and loans.",
+                "Started the React frontend of its back-office app, then a payment portal in Next.js and TypeScript."
+            ]
+        }
+    ],
     "education": [
         {
             "degree": "BSc Applied Geophysics",

@@ -1,5 +1,7 @@
 // Prints the résumé to public/resume.pdf from the same data as the site:
 // src/data/experiences.json for the roles, src/data/resume.json for the rest.
+// Roles marked "resume": false are on the site only; the ones in resume.json are
+// on the résumé only.
 //
 //   yarn resume
 //
@@ -19,7 +21,10 @@ const read = async (file) =>
   JSON.parse(await readFile(path.join(ROOT, "src/data", file), "utf8"));
 
 const resume = await read("resume.json");
-const experiences = await read("experiences.json");
+const experiences = [
+  ...(await read("experiences.json")).filter((role) => role.resume !== false),
+  ...resume.experience,
+];
 resume.summary = resume.summary.replace("{years}", yearsInWords());
 
 const browser = await chromium.launch();

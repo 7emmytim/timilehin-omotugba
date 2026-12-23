@@ -12,7 +12,7 @@
             "Created and led an internal marketing platform that publishes to 6 social platforms, and cut a slow page from 4s to 0.46s.",
             "Built the AI writing copilot, content calendar and billing flows for a LinkedIn content SaaS, and cut slow database queries from 282 to 1."
         ],
-        "summary": "I built client and internal products with React and TypeScript, including a Dutch retail webshop, a trading app, an AI course site and social media tools.",
+        "summary": "I worked on client and internal products with different teams, including a Dutch retail webshop, a trading app, an AI course site and social media tools.",
         "skills": [
             "React",
             "Next.js",
@@ -20,28 +20,6 @@
             "Node.js",
             "Supabase",
             "Docker"
-        ]
-    },
-    {
-        "company": "AFEX",
-        "title": "Frontend Developer",
-        "type": "Full-time",
-        "location": "Hybrid",
-        "duration": "Jan 2021 - Jul 2023",
-        "period": "2021 - 2023",
-        "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGUXraIhl0u8w/company-logo_100_100/company-logo_100_100/0/1630644778319/afex_commodities_exchange_logo?e=1761782400&v=beta&t=1wjrZWIqYHNZTCs8LidvduOyfTXZDsdZboo4sBrciYM",
-        "highlights": [
-            "Joined as an intern in 2021 and became a Frontend Developer in 2022.",
-            "Wrote most of the frontend for ComX, AFEX's commodities trading web app, in React, including live prices and the order book over websockets, spot and OTC trading, loans and multi-currency.",
-            "Started the ComX admin app and AFEX's payment portal, setting the portal's architecture in Next.js and TypeScript."
-        ],
-        "summary": "I joined AFEX as an intern in 2021 and wrote most of the frontend for ComX, its commodities trading web app, plus its admin app and payment portal.",
-        "skills": [
-            "Next.js",
-            "React",
-            "TypeScript",
-            "Mantine UI",
-            "Vitest"
         ]
     },
     {
@@ -55,7 +33,7 @@
             "Built the frontend for SydFunds, Sydani's grant management platform, in a team of four, and shipped it in seven weeks to NICRAT, a national cancer research institute.",
             "Built a form builder and a workflow builder so staff can set up each grant's application form and stages without code, plus review, approval and Access Bank payment flows, and the sydfunds.com marketing site."
         ],
-        "summary": "I built the frontend for SydFunds, a grant management platform, and it went live for NICRAT, a national cancer research institute, seven weeks after I started.",
+        "summary": "I worked in a team of four on SydFunds, a grant management platform. It went live for NICRAT, a national cancer research institute, in seven weeks.",
         "skills": [
             "Next.js",
             "TypeScript",
@@ -81,6 +59,45 @@
             "Next.js",
             "Mantine UI",
             "TypeScript",
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "company": "Volomn",
+        "title": "Frontend Developer",
+        "type": "Contract",
+        "location": "Remote",
+        "duration": "Jan 2023 - Mar 2023",
+        "period": "2023",
+        "resume": false,
+        "highlights": [
+            "Took over a tech talent platform's Next.js marketing site and got it to production in under four weeks, with content managed in a Strapi CMS through GraphQL.",
+            "Built the talents page, the new homepage, hire and newsletter forms with email validation, and a blog with per-post SEO tags, from Figma designs."
+        ],
+        "summary": "I took over a tech talent platform's marketing site from another developer and got it to production in under four weeks.",
+        "skills": [
+            "Next.js",
+            "React",
+            "Strapi",
+            "GraphQL"
+        ]
+    },
+    {
+        "company": "Klasha",
+        "title": "Integration and Test Engineer",
+        "type": "Contract",
+        "location": "Remote",
+        "duration": "Mar 2022",
+        "period": "2022",
+        "resume": false,
+        "highlights": [
+            "Built a React ecommerce store from a Figma design, integrated Klasha's payment gateway into the checkout, and tested wallet and card payments end to end.",
+            "Reported the integration problems to Klasha's team, including gaps in the integration docs."
+        ],
+        "summary": "I built a React store to test Klasha's payment gateway end to end, and reported the integration problems I found to its team.",
+        "skills": [
+            "React",
+            "JavaScript",
             "Tailwind CSS"
         ]
     }
