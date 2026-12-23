@@ -26,13 +26,13 @@ This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-appl
 
 ## Project screenshots
 
-The images in Selected work are taken from each project's live site, listed
-in `src/data/projects.json`. To refresh them after a site changes:
+The image in the Project section is taken from the live site, listed in
+`src/data/projects.json`. To refresh them after a site changes:
 
 ```bash
 npx playwright install chromium   # once per machine
 yarn screenshots                  # every project
-yarn screenshots helpa-v3         # one project, by its "image" name
+yarn screenshots the-edifying-assembly   # one project, by its "image" name
 ```
 
 They're saved to `public/images/<image>.png`. If a site fails to load, its
@@ -41,9 +41,7 @@ the new images before committing, in case a site showed a cookie banner or a
 loading screen.
 
 Per-site settings live at the top of `scripts/screenshots.mjs`: elements to
-hide before capturing, or a reason to skip a site. Africa Exchange is
-skipped because its image server blocks automated browsers, so its
-screenshot is updated by hand.
+hide before capturing, or a reason to skip a site.
 
 ## Résumé
 

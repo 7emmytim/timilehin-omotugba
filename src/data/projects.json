@@ -1,16 +1,5 @@
 [
     {
-        "name": "Africa Exchange",
-        "company": "AFEX",
-        "image": "africa-exchange-v2",
-        "url": "https://africaexchange.com/",
-        "tags": [
-            "Trading",
-            "AFEX"
-        ],
-        "description": "A marketplace where farmers, processors and investors buy and sell agricultural commodities across Africa."
-    },
-    {
         "name": "The Edifying Assembly",
         "company": "The Edifying Assembly",
         "image": "the-edifying-assembly",
@@ -21,58 +10,5 @@
             "Community"
         ],
         "description": "A church website for edifying content and learning about God."
-    },
-    {
-        "name": "Cudie",
-        "company": "Cudie",
-        "image": "cudie",
-        "video": "cudie",
-        "url": "https://cudie.ng/",
-        "tags": [
-            "Payments",
-            "Admin"
-        ],
-        "description": "A payments app for sending money, buying airtime and paying bills."
-    },
-    {
-        "name": "Helpa",
-        "company": "Helpa",
-        "image": "helpa-v3",
-        "url": "https://helpa.me/",
-        "tags": [
-            "Healthcare",
-            "Charity"
-        ],
-        "description": "A crowdfunding platform where people and NGOs across Africa raise money for medical bills and other causes, from donors anywhere."
-    },
-    {
-        "name": "SydFunds",
-        "company": "SydFunds",
-        "image": "sydfunds",
-        "inset": "nicrat",
-        "url": "https://sydfunds.com/",
-        "links": [
-            {
-                "label": "NICRAT's portal",
-                "url": "https://nicrat.sydfunds.com/"
-            }
-        ],
-        "tags": [
-            "Grants",
-            "NICRAT"
-        ],
-        "description": "A grant management platform. NICRAT, a national research institute, runs its funding calls on it."
-    },
-    {
-        "name": "Personal Portfolio",
-        "company": "Timilehin Omotugba",
-        "image": "personal-portfolio",
-        "video": "personal-portfolio",
-        "url": "https://timilehinomotugba.com/",
-        "tags": [
-            "Portfolio",
-            "Personal"
-        ],
-        "description": "My personal portfolio, with selected projects, experience and a code view of the site."
     }
 ]

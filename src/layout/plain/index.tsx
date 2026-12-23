@@ -6,8 +6,8 @@ import { Footer } from "./footer";
 import { Header } from "./header";
 import { Hero } from "./hero";
 import { Playground } from "./playground";
+import { Project } from "./project";
 import { SideRails } from "./shared";
-import { Work } from "./work";
 
 /**
  * Reader mode: an ordinary page for visitors who don't read code. No editor
@@ -24,8 +24,8 @@ export function PlainPage() {
       <main className="flex-1">
         <Hero />
         <Facts />
-        <Work />
         <Experience />
+        <Project />
         <Playground />
         <Contact />
       </main>

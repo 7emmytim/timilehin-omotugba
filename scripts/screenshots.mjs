@@ -1,7 +1,7 @@
-// Captures each project's live site for the Selected work section.
+// Captures each project's live site for the Project section.
 //
 //   yarn screenshots              all projects
-//   yarn screenshots helpa-v3     one project, by its "image" name
+//   yarn screenshots the-edifying-assembly     one project, by its "image" name
 //
 // Needs Chromium once: npx playwright install chromium
 
@@ -24,15 +24,7 @@ const SETTLE_MS = 1_500;
  * - skip: why this site's screenshot is kept by hand instead.
  * - hide: elements to remove before capturing, like chat buttons.
  */
-const SITE_OPTIONS = {
-  "africa-exchange-v2": {
-    skip: "its image server refuses automated browsers (403), so the logo and pictures come back broken. Update public/images/africa-exchange-v2.png by hand.",
-  },
-  "helpa-v3": { hide: ['a[href^="https://wa.me"]'] },
-  cudie: {
-    skip: "its image is the first frame of public/videos/cudie.mp4 and has to match it. Regenerate it from the video with ffmpeg.",
-  },
-};
+const SITE_OPTIONS = {};
 
 const projects = JSON.parse(
   await readFile(path.join(ROOT, "src/data/projects.json"), "utf8"),

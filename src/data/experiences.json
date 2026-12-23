@@ -54,7 +54,7 @@
             "Took donations through Paystack, Flutterwave, Squad and Stripe, and added a blog, an affiliate programme, recurring NGO donations and an AI story writer.",
             "Rebuilt the user app and admin dashboard in TypeScript as v2, including websites NGOs can set up for themselves, and took both live."
         ],
-        "summary": "As the sole frontend engineer, I built the first version of Helpa's donor, fundraiser and admin apps, then rebuilt them in TypeScript as v2, which runs on helpa.me today.",
+        "summary": "As the sole frontend engineer, I built the first version of Helpa's donor, fundraiser and admin apps, then rebuilt them in TypeScript as v2 and took it live.",
         "skills": [
             "Next.js",
             "Mantine UI",

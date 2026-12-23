@@ -1,5 +1,3 @@
-import projects from "@/data/projects.json";
-
 export type Option = { label: string; example?: string; muted?: boolean };
 export type Country = { code: string; name: string };
 export type Question = {
@@ -8,9 +6,7 @@ export type Question = {
   options: Option[];
   answer: string;
   explanation: string;
-  clue?: string;
   country?: Country;
-  project?: { name: string; anchor: string };
 };
 
 export function shuffle<T>(items: readonly T[]): T[] {
@@ -54,26 +50,6 @@ export function flagQuestion(country: Country, choices: Country[]): Question {
     explanation: `That’s the flag of ${country.name}.`,
   };
 }
-
-const projectQuestions: Question[] = projects.filter(({ description, name }) =>
-  description && name !== "Personal Portfolio",
-).map((project) => ({
-  id: project.image,
-  prompt: "Which project fits this clue?",
-  clue: project.description,
-  options: [],
-  answer: project.name,
-  explanation: `The project is ${project.name}.`,
-  project: { name: project.name, anchor: `#project-${project.image}` },
-}));
-
-export function projectQuestion(question: Question): Question {
-  const others = projectQuestions.filter(({ id }) => id !== question.id);
-  const choices = [question, ...shuffle(others).slice(0, 3)];
-  return { ...question, options: shuffle(choices).map(({ answer }) => ({ label: answer })) };
-}
-
-export { projectQuestions };
 
 const contrast = ["Your changes were saved.", "Your reservation is confirmed.", "Payment received."].map((message, index) => ({
   id: `contrast-${index}`,

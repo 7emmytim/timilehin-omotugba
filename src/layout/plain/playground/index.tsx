@@ -2,13 +2,11 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Accent, SectionTitle, WRAP } from "../shared";
 import {
-  designQuestions, flagQuestion, localFlags, projectQuestion, projectQuestions,
-  shuffle, starterCountries, type Country, type Question,
+  designQuestions, flagQuestion, localFlags, shuffle, starterCountries, type Country, type Question,
 } from "./questions";
 
 const games = [
   { id: "flags", label: "Guess the flag" },
-  { id: "projects", label: "Guess the project" },
   { id: "design", label: "Spot the UI bug" },
 ] as const;
 
@@ -69,7 +67,7 @@ function Quiz({ game, active }: { game: Game; active: boolean }) {
   const answered = selected !== undefined;
   const waitingForFlag = question?.country && !localFlags[question.id] && loadedFlag !== question.id;
   const gameLabel = games.find(({ id }) => id === game)?.label;
-  const visual = game !== "design";
+  const visual = game === "flags";
 
   const focusHeading = useCallback(() => {
     requestAnimationFrame(() => {
@@ -111,12 +109,9 @@ function Quiz({ game, active }: { game: Game; active: boolean }) {
           )).slice(0, 3);
           return flagQuestion(country, shuffle([country, ...choices]));
         });
-      } else if (game === "design") {
+      } else {
         questions = nextQuestions(designQuestions, seen.current, 3)
           .map((item) => ({ ...item, options: shuffle(item.options) }));
-      } else {
-        questions = nextQuestions(projectQuestions, seen.current, 1)
-          .map((item) => projectQuestion(item));
       }
       questions.forEach(({ id }) => seen.current.add(id));
       setRound(questions);
@@ -164,11 +159,6 @@ function Quiz({ game, active }: { game: Game; active: boolean }) {
       {visual && (
         <div className="grid min-h-40 place-items-center rounded-xl bg-leaf-dim px-5 py-6 sm:min-h-64 sm:p-8">
           {question?.country && <FlagArt key={question.id} country={question.country} onLoad={() => setLoadedFlag(question.id)} onError={replaceUnavailableFlag} />}
-          {question?.clue && (
-            <blockquote className="m-0 max-w-[24ch] text-center font-serif text-3xl leading-tight text-leaf italic sm:text-4xl">
-              {question.clue}
-            </blockquote>
-          )}
           {!question && <span className="font-serif text-6xl text-leaf italic" aria-hidden="true">{score}/{round.length}</span>}
         </div>
       )}
@@ -216,18 +206,13 @@ function Quiz({ game, active }: { game: Game; active: boolean }) {
           {answered && `${selected === question?.answer ? "Correct!" : "Good try."} ${question?.explanation ?? ""}`}
         </p>
         <div className="mt-2 flex flex-wrap items-center gap-3">
-          {answered && question?.project && (
-            <a href={question.project.anchor} className="inline-flex min-h-11 items-center text-sm font-semibold text-leaf underline underline-offset-4">
-              See {question.project.name} <span className="ml-1" aria-hidden="true">↑</span>
-            </a>
-          )}
           {(answered || !question) && (
             <button
               type="button"
               className={actionClass}
               disabled={loading}
               onClick={() => {
-                if (!question || game === "projects") void startRound(true);
+                if (!question) void startRound(true);
                 else {
                   setPosition(position + 1);
                   setSelected(undefined);
@@ -235,7 +220,7 @@ function Quiz({ game, active }: { game: Game; active: boolean }) {
                 }
               }}
             >
-              {loading ? "Loading flags…" : !question ? "Play again" : game === "projects" ? "Another project" : position + 1 === round.length ? "See score" : "Next question"}
+              {loading ? "Loading flags…" : !question ? "Play again" : position + 1 === round.length ? "See score" : "Next question"}
             </button>
           )}
         </div>
