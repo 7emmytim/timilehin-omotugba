@@ -11,6 +11,18 @@
         "description": "A marketplace where farmers, processors and investors buy and sell agricultural commodities across Africa."
     },
     {
+        "name": "The Edifying Assembly",
+        "company": "The Edifying Assembly",
+        "image": "the-edifying-assembly",
+        "video": "the-edifying-assembly",
+        "url": "https://theedifyingassembly.com/",
+        "tags": [
+            "Church",
+            "Community"
+        ],
+        "description": "A church website for edifying content and learning about God."
+    },
+    {
         "name": "Cudie",
         "company": "Cudie",
         "image": "cudie",
@@ -50,18 +62,6 @@
             "NICRAT"
         ],
         "description": "A grant management platform. NICRAT, a national research institute, runs its funding calls on it."
-    },
-    {
-        "name": "The Edifying Assembly",
-        "company": "The Edifying Assembly",
-        "image": "the-edifying-assembly",
-        "video": "the-edifying-assembly",
-        "url": "https://theedifyingassembly.com/",
-        "tags": [
-            "Church",
-            "Community"
-        ],
-        "description": "A church website for edifying content and learning about God."
     },
     {
         "name": "Personal Portfolio",
