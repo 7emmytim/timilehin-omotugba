@@ -32,9 +32,6 @@ const SITE_OPTIONS = {
   cudie: {
     skip: "its image is the first frame of public/videos/cudie.mp4 and has to match it. Regenerate it from the video with ffmpeg.",
   },
-  baddecisions: {
-    skip: "its image is the first frame of public/videos/baddecisions.mp4 and has to match it. Regenerate it from the video with ffmpeg.",
-  },
 };
 
 const projects = JSON.parse(
